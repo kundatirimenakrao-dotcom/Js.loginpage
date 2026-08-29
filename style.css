@@ -1,0 +1,249 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+}
+
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.left-section {
+    width: 50%;
+    height: 100vh;
+
+    background-color: #f1f8e9;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+    width: 300px;
+    height: 300px;
+
+    object-fit: contain;
+}
+
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.right-section {
+    width: 50%;
+    height: 100vh;
+
+    background-color: #1ed6b1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================
+   LOGIN BOX
+========================= */
+
+.login-box {
+    width: 80%;
+    max-width: 500px;
+
+    background-color: white;
+
+    padding: 65px 38px 38px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   LOGIN TITLE
+========================= */
+
+.login-box h1 {
+    text-align: center;
+
+    font-size: 38px;
+
+    color: #251552;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   LABEL
+========================= */
+
+.login-box label {
+    display: block;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    color: #37245f;
+
+    margin-bottom: 9px;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.login-box input {
+    width: 100%;
+
+    height: 53px;
+
+    padding: 0 15px;
+
+    border: 1.5px solid #6d69c6;
+
+    border-radius: 9px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    margin-bottom: 20px;
+}
+
+
+/* INPUT FOCUS */
+
+.login-box input:focus {
+    border-color: #5148a5;
+}
+
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+#loginButton {
+    width: 100%;
+
+    height: 53px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background-color: #716bb7;
+
+    color: white;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* BUTTON HOVER */
+
+#loginButton:hover {
+    background-color: #5c56a1;
+}
+
+
+/* =========================
+   REGISTER
+========================= */
+
+.register {
+    margin-top: 24px;
+
+    font-size: 19px;
+
+    color: #29234d;
+}
+
+
+.register a {
+    color: #211448;
+
+    font-weight: bold;
+
+    text-decoration: underline;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .left-section {
+        width: 100%;
+        height: 40vh;
+    }
+
+    .right-section {
+        width: 100%;
+        height: 60vh;
+    }
+
+    .logo {
+        width: 180px;
+        height: 180px;
+    }
+
+    .login-box {
+        width: 90%;
+
+        padding: 40px 25px 30px;
+    }
+
+}
